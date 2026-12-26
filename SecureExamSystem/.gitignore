@@ -1,0 +1,44 @@
+# Local configuration and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Node, Vite and TypeScript
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+coverage/
+.cache/
+
+# Flutter and Windows
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.flutter-plugins*
+build/
+**/windows/flutter/ephemeral/
+*.pdb
+
+# Runtime data
+*.log
+/backend/logs/*
+!/backend/logs/.gitkeep
+/database/backups/*
+!/database/backups/.gitkeep
+*.dump
+*.backup
+*.sql.gz
+
+# Editors and operating systems
+.idea/
+.vscode/
+.vs/
+*.iml
+.DS_Store
+Thumbs.db

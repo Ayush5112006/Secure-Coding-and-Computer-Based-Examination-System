@@ -1,0 +1,269 @@
+SecureExamSystem/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   └── .gitkeep
+│   └── workflows/
+│       └── .gitkeep
+├── backend/
+│   ├── logs/
+│   │   └── .gitkeep
+│   ├── src/
+│   │   ├── config/
+│   │   │   └── .gitkeep
+│   │   ├── integrations/
+│   │   │   ├── cloudflare-r2/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── gemini/
+│   │   │   │   └── .gitkeep
+│   │   │   └── judge0/
+│   │   │       └── .gitkeep
+│   │   ├── jobs/
+│   │   │   └── .gitkeep
+│   │   ├── middleware/
+│   │   │   └── .gitkeep
+│   │   ├── modules/
+│   │   │   ├── analytics/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── auth/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── classes/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── departments/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── evaluation/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── exams/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── monitoring/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── questions/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── reports/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── results/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── security/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── students/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── subjects/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── submissions/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── teachers/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── testcases/
+│   │   │   │   └── .gitkeep
+│   │   │   └── users/
+│   │   │       └── .gitkeep
+│   │   ├── sockets/
+│   │   │   └── .gitkeep
+│   │   ├── types/
+│   │   │   └── .gitkeep
+│   │   ├── utils/
+│   │   │   └── .gitkeep
+│   │   └── validators/
+│   │       └── .gitkeep
+│   ├── tests/
+│   │   └── .gitkeep
+│   ├── .env.example
+│   └── README.md
+├── database/
+│   ├── backups/
+│   │   └── .gitkeep
+│   ├── diagrams/
+│   │   └── .gitkeep
+│   ├── prisma/
+│   │   └── migrations/
+│   │       └── .gitkeep
+│   ├── scripts/
+│   │   └── .gitkeep
+│   ├── seeds/
+│   │   └── .gitkeep
+│   ├── .env.example
+│   └── README.md
+├── deployment/
+│   ├── docker/
+│   │   └── .gitkeep
+│   ├── nginx/
+│   │   └── .gitkeep
+│   └── scripts/
+│       └── .gitkeep
+├── documentation/
+│   ├── API-documentation/
+│   │   └── .gitkeep
+│   ├── architecture/
+│   │   └── .gitkeep
+│   ├── ER-diagram/
+│   │   └── .gitkeep
+│   ├── presentation/
+│   │   └── .gitkeep
+│   ├── project-report/
+│   │   └── .gitkeep
+│   ├── screenshots/
+│   │   └── .gitkeep
+│   ├── SRS/
+│   │   └── .gitkeep
+│   ├── testing/
+│   │   └── .gitkeep
+│   ├── UI-UX/
+│   │   └── .gitkeep
+│   └── UML-diagrams/
+│       └── .gitkeep
+├── shared/
+│   ├── api-contracts/
+│   │   └── .gitkeep
+│   ├── constants/
+│   │   └── .gitkeep
+│   ├── sample-data/
+│   │   └── .gitkeep
+│   ├── schemas/
+│   │   └── .gitkeep
+│   └── socket-events/
+│       └── .gitkeep
+├── student-desktop/
+│   ├── assets/
+│   │   ├── fonts/
+│   │   │   └── .gitkeep
+│   │   ├── icons/
+│   │   │   └── .gitkeep
+│   │   ├── images/
+│   │   │   └── .gitkeep
+│   │   └── monaco/
+│   │       └── .gitkeep
+│   ├── installer/
+│   │   └── .gitkeep
+│   ├── lib/
+│   │   ├── core/
+│   │   │   ├── constants/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── network/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── routes/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── theme/
+│   │   │   │   └── .gitkeep
+│   │   │   └── utils/
+│   │   │       └── .gitkeep
+│   │   ├── features/
+│   │   │   ├── authentication/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── code_editor/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── coding_exam/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── dashboard/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── exam_recovery/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── exam_security/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── examination/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── profile/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── quiz_exam/
+│   │   │   │   └── .gitkeep
+│   │   │   └── results/
+│   │   │       └── .gitkeep
+│   │   ├── models/
+│   │   │   └── .gitkeep
+│   │   ├── providers/
+│   │   │   └── .gitkeep
+│   │   ├── services/
+│   │   │   └── .gitkeep
+│   │   └── widgets/
+│   │       └── .gitkeep
+│   ├── test/
+│   │   └── .gitkeep
+│   ├── windows/
+│   │   └── .gitkeep
+│   ├── .env.example
+│   └── README.md
+├── teacher-dashboard/
+│   ├── public/
+│   │   └── .gitkeep
+│   ├── src/
+│   │   ├── assets/
+│   │   │   ├── fonts/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── icons/
+│   │   │   │   └── .gitkeep
+│   │   │   └── images/
+│   │   │       └── .gitkeep
+│   │   ├── components/
+│   │   │   ├── charts/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── common/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── forms/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── tables/
+│   │   │   │   └── .gitkeep
+│   │   │   └── ui/
+│   │   │       └── .gitkeep
+│   │   ├── constants/
+│   │   │   └── .gitkeep
+│   │   ├── context/
+│   │   │   └── .gitkeep
+│   │   ├── hooks/
+│   │   │   └── .gitkeep
+│   │   ├── layouts/
+│   │   │   └── .gitkeep
+│   │   ├── pages/
+│   │   │   ├── admin/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── ai-generator/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── analytics/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── auth/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── classes/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── dashboard/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── departments/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── examinations/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── live-monitoring/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── profile/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── question-bank/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── reports/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── results/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── security-logs/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── settings/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── students/
+│   │   │   │   └── .gitkeep
+│   │   │   ├── subjects/
+│   │   │   │   └── .gitkeep
+│   │   │   └── teachers/
+│   │   │       └── .gitkeep
+│   │   ├── routes/
+│   │   │   └── .gitkeep
+│   │   ├── services/
+│   │   │   └── .gitkeep
+│   │   ├── store/
+│   │   │   └── .gitkeep
+│   │   ├── styles/
+│   │   │   └── .gitkeep
+│   │   ├── types/
+│   │   │   └── .gitkeep
+│   │   └── utils/
+│   │       └── .gitkeep
+│   ├── tests/
+│   │   └── .gitkeep
+│   ├── .env.example
+│   └── README.md
+├── .editorconfig
+├── .gitignore
+├── CONTRIBUTING.md
+└── README.md
